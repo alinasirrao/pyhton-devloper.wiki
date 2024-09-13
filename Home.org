@@ -1,0 +1,6 @@
+### # Welcome to my GitHub wiki! Here you'll find information about my Python projects, development practices, and how you can collaborate with me.
+ 1. Name:  Ali Nasir
+ 2. Professional Background :I am a python developer in  python and its been 2 year of experience I have in python. I use django frame work for website develpoment
+ 3.Specializations:website development is my main skill . I have about 2 years of experience in djongo
+ 4.Contact Information: alinasirkbwm@gmial.com is my gmail and where you can contact me my linkdin id is Rao Ali_nasir Ali_nasir
+ 
